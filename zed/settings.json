@@ -6,7 +6,37 @@
 // To see all of Zed's default settings without changing your
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
+//
 {
+  "agent_servers": {
+    "antigravity-acp": {
+      "type": "registry"
+    }
+  },
+  "language_models": {
+    "openai_compatible": {
+      "Unsloth Local": {
+        "api_url": "http://127.0.0.1:8888/v1",
+        "available_models": [
+          {
+            "name": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+            "max_tokens": 32768,
+            "max_output_tokens": 4096,
+            "max_completion_tokens": 32768,
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "chat_completions": true,
+              "interleaved_reasoning": false,
+              "max_tokens_parameter": false
+            }
+          }
+        ]
+      }
+    },
+  },
   "disable_ai": false,
   "cli_default_open_behavior": "existing_window",
   "icon_theme": {
@@ -17,7 +47,7 @@
   "theme": {
     "mode": "system",
     "light": "Catppuccin Latte (teal)",
-    "dark": "Everforest Dark Medium (blur)",
+    "dark": "Catppuccin Frappé",
   },
   "buffer_font_family": "JetBrainsMono Nerd Font",
   "ui_font_family": "Victor Mono",
@@ -50,6 +80,20 @@
     "dock": "left",
   },
   "agent": {
+    "default_profile": "write",
+    "sandbox_permissions": {
+      "write_paths": [
+        "/run/media/vsbabu/dotcache/home/projects/convaiilaya"
+      ]
+    },
+    "default_model": {
+      "provider": "Unsloth Local",
+      "model": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "enable_thinking": false
+    },
+    "threads_sidebar": {
+      "position": "right"
+    },
     "dock": "right",
     "favorite_models": [],
     "model_parameters": [],

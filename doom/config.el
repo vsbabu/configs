@@ -4,6 +4,7 @@
       user-mail-address "xxx")
 (setq org-directory "~/d/xxx"
       org-roam-directory (concat org-directory "roam")
+      org-agenda-files (list org-roam-directory)
       org-crypt-key "xxx"
 )
 (setenv "GPG_AGENT_INFO" nil)
@@ -11,8 +12,10 @@
 (load! "personal")
 
 ; https://github.com/Cardoso1994/doom-everforest-theme
-(setq doom-everforest-background 'medium) 
-(setq doom-theme 'doom-everforest)
+;(setq doom-everforest-background 'medium) 
+;(setq doom-theme 'doom-everforest)
+(setq catppuccin-flavor 'frappe)
+(setq doom-theme 'catppuccin)
 
 ; these themes have different font-sizes; make it all same and assign colors
 (custom-theme-set-faces! '(doom-everforest doom-everforest-light)
@@ -33,7 +36,8 @@
      org-modern-priority 
      '((?A . "🟠")
        (?B . "🟡")
-       (?C . "🟣"))
+       (?C . "🔵")
+       (?D . "⚪️"))
      org-modern-todo t
      org-modern-keyword t)))
 
@@ -47,6 +51,8 @@
   doom-big-font
     (font-spec :family "JetBrains Mono" :size 48)
 )
+(add-to-list 'default-frame-alist '(width . 120))
+(add-to-list 'default-frame-alist '(height . 48))
 (setq display-line-numbers-type nil)
 (menu-bar-mode 1)
 
@@ -71,4 +77,36 @@
          ;; Change 'html to 'latex, 'md, or 'ascii depending on your needs
          (org-html-export-to-html nil t))))
    ))
+
+;; Force initial frame to take focus on startup
+(add-hook 'window-setup-hook
+          (lambda ()
+            (select-frame-set-input-focus (selected-frame))))
+
+;; Force subsequent frames to take focus (especially if using emacsclient)
+(add-hook 'server-switch-hook
+          (lambda ()
+            (select-frame-set-input-focus (selected-frame))))
+
+(add-hook! 'doom-after-init-hook
+  (let* ((width-chars 120)     ; Desired width in characters
+         (height-chars 48)     ; Desired height in lines
+         ;; Enable pixelwise resizing to calculate exact centering
+         (_ (setq frame-resize-pixelwise t)) 
+         ;; Get screen dimensions in pixels
+         (screen-width (display-pixel-width))
+         (screen-height (display-pixel-height))
+         ;; Calculate frame dimensions in pixels
+         (frame-width (* width-chars (frame-char-width)))
+         (frame-height (* height-chars (frame-char-height)))
+         ;; Calculate the top/left coordinates to center it
+         (left-pos (/ (- screen-width frame-width) 2))
+         (top-pos (/ (- screen-height frame-height) 2)))
+    ;; Apply the calculated coordinates and dimensions
+    (modify-frame-parameters
+     (selected-frame)
+     `((top . ,top-pos)
+       (left . ,left-pos)
+       (width . ,width-chars)
+       (height . ,height-chars)))))
 

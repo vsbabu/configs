@@ -8,8 +8,11 @@
 # │ STARTUP                                                               │
 # ╰───────────────────────────────────────────────────────────────────────╯
 # see ../config/waybar/config.jsonc
-exec waybar
+exec waybar      
+# notification center; I don't like how it looks
 exec swaync
+# automatically tile according to space; sudo apt install autotiling to get it
+exec_always autotiling
 
 # ╭───────────────────────────────────────────────────────────────────────╮
 # │ VARIABLES                                                             │
@@ -199,6 +202,15 @@ mode "resize" {
     bindsym Escape mode "default"
 }
 
+
+# ╭───────────────────────────────────────────────────────────────────────╮
+# │ LAPTOP LID CLOSE                                                      │
+# ╰───────────────────────────────────────────────────────────────────────╯
+# when laptop is closed, I want all windows from that screen on external monitor
+# ideally, swaylock on lid:on when external monitor is not connected
+bindswitch --reload lid:on output $laptop_display disable
+bindswitch --reload lid:off output $laptop_display enable
+
 # ╭───────────────────────────────────────────────────────────────────────╮
 # │ INCLUDES                                                              │
 # ╰───────────────────────────────────────────────────────────────────────╯
@@ -211,8 +223,11 @@ include /etc/sway/config.d/*
 # ╰───────────────────────────────────────────────────────────────────────╯
 output $laptop_display {
     mode 3200x2000@90Hz
-    position 2560,0
-    scale 1.5
+    # latop screen to the right of monitor
+    # position 2560,0
+    # latop screen below monitor
+    position 370,1440
+    scale 1.8
     bg ~/Pictures/wallpapers/a-kanagawa-grids.png fill
     #see ../config/greyline/greyline.toml ; command=
 }
@@ -222,15 +237,6 @@ output HDMI-A-1 {
     position 0,0
     bg ~/Pictures/wallpapers/kate-hazen-fractal-mountains.png fill
 }
-
-# ╭───────────────────────────────────────────────────────────────────────╮
-# │ LAPTOP LID CLOSE                                                      │
-# ╰───────────────────────────────────────────────────────────────────────╯
-# when laptop is closed, I want all windows from that screen on external monitor
-# ideally, swaylock on lid:on when external monitor is not connected
-bindswitch lid:on output $laptop_display disable
-bindswitch lid:off output $laptop_display enable
-
 # ╭───────────────────────────────────────────────────────────────────────╮
 # │ STARTUP                                                               │
 # ╰───────────────────────────────────────────────────────────────────────╯

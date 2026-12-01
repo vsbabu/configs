@@ -8,7 +8,7 @@ return {
 		"LazyVim/LazyVim",
 		opts = {
 			ayucolor = "mirage",
-			colorscheme = "everforest", -- catppuccin-frappe
+			colorscheme = "catppuccin-frappe",
 		},
 	},
 }
