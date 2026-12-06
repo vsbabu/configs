@@ -1,1 +1,0 @@
-/home/vsbabu/Documents/GitHub/configs/themes/lazyvim/catppuccin_frappe.theme

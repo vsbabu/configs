@@ -26,6 +26,7 @@
     ~/.config/nvim:
         glob: true
         path: nvim/*
+        exclude: [ nvim/lua/plugins/colorscheme.lua ]
     #~/.config/i3:
     #    glob: true
     #    path: i3/*

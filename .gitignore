@@ -3,3 +3,4 @@ personal.el
 theme.el
 current.theme
 current.css
+colorscheme.lua
