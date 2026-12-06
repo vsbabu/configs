@@ -1,0 +1,23 @@
+[colors]
+background=fafafa
+foreground=575e66
+
+# Normal ANSI colors
+regular0=575e66   # black
+regular1=f07171   # red
+regular2=86b300   # green
+regular3=f2ae49   # yellow
+regular4=399ee6   # blue
+regular5=a37acc   # magenta
+regular6=4cbf99   # cyan
+regular7=c7c9cc   # white
+
+# Bright ANSI colors
+bright0=6b737c
+bright1=f07171
+bright2=86b300
+bright3=f2ae49
+bright4=399ee6
+bright5=a37acc
+bright6=4cbf99
+bright7=e6e8eb

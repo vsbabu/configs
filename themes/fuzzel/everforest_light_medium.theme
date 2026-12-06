@@ -1,0 +1,13 @@
+[colors]
+# Everforest Light
+background=fdf6e3ff
+text=5c6a72ff
+prompt=8da101ff
+placeholder=939f91ff
+input=5c6a72ff
+match=8da101ff
+selection=eaedc8ff
+selection-text=5c6a72ff
+selection-match=8da101ff
+counter=939f91ff
+border=8da101ff

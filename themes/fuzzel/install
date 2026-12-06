@@ -1,0 +1,3 @@
+#!/bin/bash
+[ -f "$(pwd)/${1}.theme" ] && ln -sf "$(pwd)/${1}.theme" ~/.config/fuzzel/current.theme
+# reload config is not available. Will take effect the next time

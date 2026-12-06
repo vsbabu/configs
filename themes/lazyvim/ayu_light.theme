@@ -1,0 +1,20 @@
+return {
+  {
+    "Shatur/neovim-ayu",
+    lazy = false,
+    priority = 1000,
+    opts = {
+      mirage = false,
+      terminal = true,
+      overrides = {},
+    },
+  },
+  {
+    "LazyVim/LazyVim",
+    opts = {
+      colorscheme = "ayu-light",
+    },
+  },
+}
+
+-- vim: set filetype=lua :

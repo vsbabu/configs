@@ -1,7 +1,9 @@
 #!/bin/bash
 
-# Quick script to switch between dark and light themese for editors I use
-# on LinuxMint and Ubuntu 26.04
+# Quick script to switch between dark and light themese for desktops
+# on LinuxMint and Ubuntu 26.04. To be archived, since this can be
+# done on desktop itself; application theme switcher is moved out 
+# of a regex based config file change to symlinked style files.
 TO_DARK=false
 TO_MIXED=false
 if [ $# -ge 1 ]; then
@@ -45,26 +47,6 @@ fi
 
 set -x
 if $TO_DARK; then
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/wezterm/sv_common.lua
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/nvim/lua/plugins/colorscheme.lua
-  sed -i --follow-symlinks "s/morning/habamax/g" ~/.config/nvim/light.nvim.lua
-  sed -i --follow-symlinks "s/000000/e5e9f0/g" ~/.config/nvim/light.nvim.lua
-  sed -i --follow-symlinks "s/eff1f5/2e3440/g" ~/.config/nvim/light.nvim.lua
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/doom/config.el
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/Code/User/settings.json
-  sed -i --follow-symlinks "s/Latte/Frappé/g" ~/.config/Code/User/settings.json
-  sed -i --follow-symlinks "s/Latte/Frappé/g" ~/.config/Antigravity/User/settings.json
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/btop/btop.conf
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/foot/foot.ini
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/tmux/tmux.conf
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/waybar/style.css
-  sed -i --follow-symlinks "s/latte/frappe/g" ~/.config/fuzzel/fuzzel.ini
-  cd ~/.config/swaync/
-  rm style.css
-  ln -s catppuccin-frappe.css style.css
-  pgrep swaync && swaync-client --reload-config --reload-css
-  cd -
-  kitten themes "Catppuccin-Frappe"
   case "$XDG_SESSION_DESKTOP" in
   "KDE")
     lookandfeeltool -a org.kde.breezedark.desktop
@@ -87,26 +69,6 @@ if $TO_DARK; then
     ;;
   esac
 else
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/wezterm/sv_common.lua
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/nvim/lua/plugins/colorscheme.lua
-  sed -i --follow-symlinks "s/habamax/morning/g" ~/.config/nvim/light.nvim.lua
-  sed -i --follow-symlinks "s/e5e9f0/000000/g" ~/.config/nvim/light.nvim.lua
-  sed -i --follow-symlinks "s/2e3440/eff1f5/g" ~/.config/nvim/light.nvim.lua
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/doom/config.el
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/Code/User/settings.json
-  sed -i --follow-symlinks "s/Frappé/Latte/g" ~/.config/Code/User/settings.json
-  sed -i --follow-symlinks "s/Frappé/Latte/g" ~/.config/Antigravity/User/settings.json
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/btop/btop.conf
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/foot/foot.ini
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/tmux/tmux.conf
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/waybar/style.css
-  sed -i --follow-symlinks "s/frappe/latte/g" ~/.config/fuzzel/fuzzel.ini
-  kitten themes "Catppuccin-Latte"
-  cd ~/.config/swaync/
-  rm style.css
-  ln -s catppuccin-latte.css style.css
-  pgrep swaync && swaync-client --reload-config --reload-css
-  cd -
   case "$XDG_SESSION_DESKTOP" in
   "KDE")
     lookandfeeltool -a org.kde.breeze.desktop
@@ -181,7 +143,3 @@ if pgrep -x "cinnamon" >/dev/null; then
   nohup cinnamon --replace >/tmp/cinnamon.log 2>&1 &
 fi
 
-if pgrep -x "waybar" >/dev/null; then
-  killall waybar
-  waybar >/dev/null 2>&1 &
-fi

@@ -1,0 +1,13 @@
+[colors]
+# Everforest Dark
+background=2d353bff
+text=d3c6aaff
+prompt=a7c080ff
+placeholder=859289ff
+input=d3c6aaff
+match=a7c080ff
+selection=3d484dff
+selection-text=d3c6aaff
+selection-match=e69875ff
+counter=859289ff
+border=a7c080ff

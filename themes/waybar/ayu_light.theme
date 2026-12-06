@@ -1,0 +1,19 @@
+@define-color cyan #3199e1;
+@define-color green #4cbf99;
+@define-color orange #f07171;
+@define-color pink #ea6c6d;
+@define-color purple #a37acc;
+@define-color red #ff5555;
+@define-color yellow #f2ae49;
+
+@define-color base #f6f6f6;
+@define-color mantle #f29718;
+@define-color text #5c6166;
+@define-color crust #686868;
+@define-color flamingo @pink;
+@define-color teal @green;
+@define-color mauve @purple;
+@define-color sky @cyan;
+@define-color rosewater @orange;
+
+/* vim: set filetype=css : */

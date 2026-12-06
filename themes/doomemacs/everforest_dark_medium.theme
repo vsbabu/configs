@@ -1,0 +1,4 @@
+; https://github.com/Cardoso1994/doom-everforest-theme
+(setq doom-everforest-background 'medium)
+(setq doom-theme 'doom-everforest)
+; vim: set filetype=lisp :

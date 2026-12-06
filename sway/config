@@ -224,9 +224,9 @@ include /etc/sway/config.d/*
 output $laptop_display {
     mode 3200x2000@90Hz
     # latop screen to the right of monitor
-    # position 2560,0
+     position 2560,0
     # latop screen below monitor
-    position 370,1440
+    #position 370,1440
     scale 1.8
     bg ~/Pictures/wallpapers/a-kanagawa-grids.png fill
     #see ../config/greyline/greyline.toml ; command=
@@ -235,7 +235,7 @@ output $laptop_display {
 output HDMI-A-1 {
     mode 2560x1440@143.999Hz
     position 0,0
-    bg ~/Pictures/wallpapers/kate-hazen-fractal-mountains.png fill
+    bg ~/Pictures/wallpapers/nothing_os_01.png fill
 }
 # ╭───────────────────────────────────────────────────────────────────────╮
 # │ STARTUP                                                               │

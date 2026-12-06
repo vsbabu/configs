@@ -1,0 +1,40 @@
+/* Everforest Light Medium Palette */
+@define-color bg_dim     #efebd4;
+@define-color bg0        #fdf6e3;
+@define-color bg1        #f4f0d9;
+@define-color bg2        #efebd4;
+@define-color bg3        #e6e2cc;
+@define-color bg4        #e0dcc7;
+@define-color bg5        #bdc3af;
+
+@define-color bg_visual  #eaedc8;
+@define-color bg_red     #fde3da;
+@define-color bg_green   #f0f1d2;
+@define-color bg_blue    #e9f0e9;
+@define-color bg_yellow  #faedcd;
+@define-color bg_purple  #fae8e2;
+
+@define-color fg         #5c6a72;
+@define-color red        #f85552;
+@define-color orange     #f57d26;
+@define-color yellow     #dfa000;
+@define-color green      #8da101;
+@define-color aqua       #35a77c;
+@define-color blue       #3a94c5;
+@define-color purple     #df69ba;
+
+@define-color grey0      #a6b0a0;
+@define-color grey1      #939f91;
+@define-color grey2      #829181;
+
+@define-color base      @bg_dim;
+@define-color mantle    @bg0;
+@define-color crust     @bg1;
+@define-color text      @fg;
+@define-color flamingo  @orange;
+@define-color teal      @green;
+@define-color mauve     @purple;
+@define-color sky       @blue;
+@define-color rosewater @orange;
+
+/* vim: set filetype=css : */

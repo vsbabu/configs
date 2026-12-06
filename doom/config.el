@@ -10,12 +10,7 @@
 (setenv "GPG_AGENT_INFO" nil)
 
 (load! "personal")
-
-; https://github.com/Cardoso1994/doom-everforest-theme
-;(setq doom-everforest-background 'medium) 
-;(setq doom-theme 'doom-everforest)
-(setq catppuccin-flavor 'frappe)
-(setq doom-theme 'catppuccin)
+(load! "theme")
 
 ; these themes have different font-sizes; make it all same and assign colors
 (custom-theme-set-faces! '(doom-everforest doom-everforest-light)

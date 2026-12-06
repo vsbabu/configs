@@ -43,6 +43,7 @@
     ~/.local/bin/:
       glob: true
       path: scripts/*
+    ~/.local/bin/switch_theme.sh: themes/switch_theme.sh
 
 
 - create:

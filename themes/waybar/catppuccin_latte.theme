@@ -25,3 +25,5 @@
 @define-color base #eff1f5;
 @define-color mantle #e6e9ef;
 @define-color crust #dce0e8;
+
+/* vim: set filetype=css : */

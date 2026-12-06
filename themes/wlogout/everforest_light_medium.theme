@@ -1,0 +1,21 @@
+window {
+    background-color: rgba(239, 235, 212, 0.85); /* #efebd4 Everforest light bg */
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+}
+
+button {
+  background-color: #fdf6e3;
+  color: #5c6a72;
+  border: 2px solid #a6b0a0;
+  box-shadow: none;
+}
+
+/*
+button:hover,
+button:focus {
+    background-color: #e6e2cc; 
+    color: #2d353b;
+    border-color: #a7c080;
+}
+*/
+/* vim: set filetype=css : */

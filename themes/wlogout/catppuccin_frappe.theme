@@ -1,0 +1,18 @@
+window {
+	background-color: rgba(12, 12, 12, 0.9);
+}
+
+button {
+  border-color: black;
+  text-decoration-color: #FFFFFF;
+  color: #FFFFFF;
+  background-color: #1E1E1E;
+}
+/* 
+button:focus, button:active, button:hover { 
+        background-color: #3700B3; 
+        outline-style: none; 
+} 
+*/
+
+/* vim: set filetype=css : */

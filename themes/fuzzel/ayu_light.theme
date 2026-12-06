@@ -1,0 +1,12 @@
+[colors]
+background=fcfcfcff
+text=575f66ff
+prompt=575f66ff
+placeholder=8a9199ff
+input=575f66ff
+match=f29718ff
+selection=f0f2f5ff
+selection-text=575f66ff
+selection-match=f29718ff
+border=e6e8ebff
+

@@ -1,0 +1,4 @@
+#!/bin/bash
+[ -f "$(pwd)/${1}.theme" ] && ln -sf "$(pwd)/${1}.css" ~/.config/swaync/style.css
+#reload config
+swaync-client --reload-css

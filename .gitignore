@@ -1,2 +1,5 @@
 **/*.bak
 personal.el
+theme.el
+current.theme
+current.css

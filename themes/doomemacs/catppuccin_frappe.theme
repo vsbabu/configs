@@ -1,0 +1,3 @@
+(setq catppuccin-flavor 'frappe)
+(setq doom-theme 'catppuccin)
+; vim: set filetype=lisp :

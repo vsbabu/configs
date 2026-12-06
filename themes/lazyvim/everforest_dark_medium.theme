@@ -1,0 +1,10 @@
+return {
+	{ "neanias/everforest-nvim", name = "everforest", priority = 1000, opts = { everforest_enable_italic = true } },
+	{
+		"LazyVim/LazyVim",
+		opts = {
+			colorscheme = "everforest",
+		},
+	},
+}
+-- vim: set filetype=lua :
