@@ -49,7 +49,7 @@
 (add-to-list 'default-frame-alist '(width . 120))
 (add-to-list 'default-frame-alist '(height . 48))
 (setq display-line-numbers-type nil)
-(menu-bar-mode 1)
+(menu-bar-mode -1)
 
 (setq deft-directory org-directory 
   deft-recursive t

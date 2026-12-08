@@ -1,0 +1,5 @@
+set -g @thm_bg      "#fafafa"
+set -g @thm_fg      "#6cbf43"
+set -g @thm_dull    "#4cbf99"
+
+# vim: set ft=tmux :
