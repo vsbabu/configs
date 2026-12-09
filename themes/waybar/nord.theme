@@ -1,0 +1,29 @@
+@define-color bg_dim    #3b4252;
+@define-color bg0       #2e3440;
+@define-color bg1       #434c5e;
+@define-color bg2       #4c566a;
+@define-color fg        #D3C6AA;
+
+@define-color red       #bf616a;
+@define-color orange    #d08770;
+@define-color yellow    #ebcb8b;
+@define-color green     #a3be8c;
+@define-color aqua      #81a1c1;
+@define-color blue      #5e81ac;
+@define-color purple    #b48ead;
+
+@define-color grey0     #d8dee9;
+@define-color grey1     #e5e9f0;
+@define-color grey2     #eceff4;
+
+@define-color base      @bg_dim;
+@define-color mantle    @bg0;
+@define-color crust     @bg1;
+@define-color text      @fg;
+@define-color flamingo  @orange;
+@define-color teal      @green;
+@define-color mauve     @purple;
+@define-color sky       @blue;
+@define-color rosewater @orange;
+
+/* vim: set filetype=css : */

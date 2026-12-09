@@ -90,6 +90,7 @@ for_window [app_id="zen"]     focus
 for_window [app_id="pwsafe"]  focus
 # ─── Floating Windows ───
 for_window [app_id="org.gnome.Nautilus"]    floating enable, resize set width 1000 height 600, move position center
+for_window [app_id="com.chmouel.raffi"]     floating enable, border none, resize set width 45 ppt height 78 ppt, move position center
 for_window [class="GitHub Desktop"]         floating enable, resize set width 1000 height 600, move position center
 for_window [app_id="pwsafe"]                floating enable, resize set width 600 height 800, move position right
 for_window [app_id="wdisplays"]                floating enable, resize set width 600 height 800, move position right
@@ -104,6 +105,7 @@ for_window [app_id="floating_shell"] floating enable, border pixel 4, move posit
 # ─── Core Applications ───
 # this works only with foot terminal; for other terminals
 bindsym $mod+k exec sway-popup-tui sway-keys  #see ../scripts/sway-keys
+bindsym $mod+t exec sway-popup-tui switch_theme.sh
 bindsym $mod+Return exec $term
 # since zen is always on workspace 2, open a new tab, grab focus and move to workspace 2
 bindsym $mod+Shift+Return exec zen --new-tab about:newtab; exec swaymsg [app_id="zen"] focus, workspace 2
