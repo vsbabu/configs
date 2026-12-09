@@ -110,6 +110,7 @@ bindsym $mod+Return exec $term
 # since zen is always on workspace 2, open a new tab, grab focus and move to workspace 2
 bindsym $mod+Shift+Return exec zen --new-tab about:newtab; exec swaymsg [app_id="zen"] focus, workspace 2
 bindsym $mod+Space exec $menu
+bindsym $mod+Shift+Space exec raffi
 bindsym $mod+e exec nautilus
 bindsym $mod+q kill
 bindsym --locked XF86PowerOff exec systemctl suspend | swaylock
@@ -237,7 +238,7 @@ output $laptop_display {
 output HDMI-A-1 {
     mode 2560x1440@143.999Hz
     position 0,0
-    bg ~/Pictures/wallpapers/nothing_os_01.png fill
+    bg ~/Pictures/wallpapers/nord_myneighbortotoro.png fill
 }
 # ╭───────────────────────────────────────────────────────────────────────╮
 # │ STARTUP                                                               │
