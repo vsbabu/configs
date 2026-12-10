@@ -1,0 +1,4 @@
+#!/bin/bash
+# this is read only for my sway config
+[ -f "$(pwd)/${1}.png" ] && ln -sf "$(pwd)/${1}.png" ~/.wallpaper.png
+swaymsg reload

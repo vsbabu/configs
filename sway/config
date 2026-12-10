@@ -231,14 +231,14 @@ output $laptop_display {
     # latop screen below monitor
     #position 370,1440
     scale 1.8
-    bg ~/Pictures/wallpapers/a-kanagawa-grids.png fill
+    bg ~/.wallpaper.png fill
     #see ../config/greyline/greyline.toml ; command=
 }
 
 output HDMI-A-1 {
     mode 2560x1440@143.999Hz
     position 0,0
-    bg ~/Pictures/wallpapers/nord_myneighbortotoro.png fill
+    bg ~/.wallpaper.png fill
 }
 # ╭───────────────────────────────────────────────────────────────────────╮
 # │ STARTUP                                                               │
