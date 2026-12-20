@@ -1,0 +1,86 @@
+# Nord Light (Snow Storm) theme for btop
+
+# Main background, empty for terminal default
+theme[main_bg]="#ECEFF4"
+
+# Main text color (Polar Night nord0)
+theme[main_fg]="#2E3440"
+
+# Title color for boxes (Frost nord10)
+theme[title]="#5E81AC"
+
+# Highlight color for keyboard shortcuts (Aurora nord11)
+theme[hi_fg]="#BF616A"
+
+# Background color of selected item in processes box (Snow Storm nord4)
+theme[selected_bg]="#D8DEE9"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#2E3440"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#9AA5B8"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#4C566A"
+
+# Background color of the percentage meters
+theme[meter_bg]="#D8DEE9"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#5E81AC"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#81A1C1"
+theme[mem_box]="#8FBCBB"
+theme[net_box]="#B48EAD"
+theme[proc_box]="#5E81AC"
+
+# Box divider line and small boxes line color
+theme[div_line]="#D8DEE9"
+
+# Temperature graph colors (Frost -> Aurora)
+theme[temp_start]="#5E81AC"
+theme[temp_mid]="#D08770"
+theme[temp_end]="#BF616A"
+
+# CPU graph colors
+theme[cpu_start]="#88C0D0"
+theme[cpu_mid]="#81A1C1"
+theme[cpu_end]="#5E81AC"
+
+# Mem/Disk free meter
+theme[free_start]="#A3BE8C"
+theme[free_mid]="#8FBCBB"
+theme[free_end]="#5E81AC"
+
+# Mem/Disk cached meter
+theme[cached_start]="#88C0D0"
+theme[cached_mid]="#81A1C1"
+theme[cached_end]="#5E81AC"
+
+# Mem/Disk available meter
+theme[available_start]="#D08770"
+theme[available_mid]="#EBCB8B"
+theme[available_end]="#A3BE8C"
+
+# Mem/Disk used meter
+theme[used_start]="#D08770"
+theme[used_mid]="#BF616A"
+theme[used_end]="#B48EAD"
+
+# Download graph colors
+theme[download_start]="#8FBCBB"
+theme[download_mid]="#88C0D0"
+theme[download_end]="#5E81AC"
+
+# Upload graph colors
+theme[upload_start]="#B48EAD"
+theme[upload_mid]="#D08770"
+theme[upload_end]="#BF616A"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#5E81AC"
+theme[process_mid]="#D08770"
+theme[process_end]="#BF616A"
+

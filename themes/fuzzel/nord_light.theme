@@ -1,0 +1,22 @@
+[colors]
+# Background (nord6 - Snow Storm)
+background=eceff4ff
+# Unselected entry text (nord0 - Polar Night)
+text=2e3440ff
+# Search prompt symbol (nord10 - Frost)
+prompt=5e81acff
+# Placeholder text (nord3 - Polar Night)
+placeholder=4c566aff
+# Typed search input (nord0 - Polar Night)
+input=2e3440ff
+# Highlighted matching characters (nord10 - Frost)
+match=5e81acff
+# Selected entry background (nord4 - Snow Storm)
+selection=d8dee9ff
+# Selected entry text (nord0 - Polar Night)
+selection-text=2e3440ff
+# Selected entry matching characters (nord10 - Frost)
+selection-match=5e81acff
+# Match counter on the right (nord3 - Polar Night)
+counter=4c566aff
+border=87a66cff

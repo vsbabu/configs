@@ -1,0 +1,55 @@
+# Nord Light (Snow Storm) for Kitty
+# Based on the Nord Snow Storm & Polar Night palettes, with darkened ANSI accents for WCAG AA contrast
+
+foreground              #2E3440
+background              #ECEFF4
+selection_foreground    #2E3440
+selection_background    #D8DEE9
+
+# Cursor
+cursor                  #2E3440
+cursor_text_color       #ECEFF4
+
+# URL underline
+url_color               #3B5E85
+
+# Window borders
+active_border_color     #3B5E85
+inactive_border_color   #D8DEE9
+bell_border_color       #AE4750
+
+# Tab bar
+tab_bar_background      #E5E9F0
+active_tab_foreground   #2E3440
+active_tab_background   #ECEFF4
+inactive_tab_foreground #4C566A
+inactive_tab_background #D8DEE9
+
+# Marks
+mark1_foreground        #ECEFF4
+mark1_background        #3B5E85
+mark2_foreground        #ECEFF4
+mark2_background        #865B7F
+mark3_foreground        #ECEFF4
+mark3_background        #0C7482
+
+# Normal colors (Polar Night & darkened Frost/Aurora)
+color0                  #3B4252
+color1                  #AE4750
+color2                  #577140
+color3                  #7F6614
+color4                  #3B5E85
+color5                  #865B7F
+color6                  #0C7482
+color7                  #5F6A7E
+
+# Bright colors
+color8                  #4C566A
+color9                  #AE4750
+color10                 #577140
+color11                 #7F6614
+color12                 #3B5E85
+color13                 #865B7F
+color14                 #0C7482
+color15                 #434C5E
+

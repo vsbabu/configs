@@ -1,0 +1,31 @@
+[colors]
+# Background (Snow Storm: nord6) & Foreground (Polar Night: nord0)
+background=eceff4
+foreground=2e3440
+
+# Cursor (foreground / background)
+cursor=eceff4 2e3440
+
+# Selection (Polar Night / Snow Storm: nord4)
+selection-foreground=2e3440
+selection-background=d8dee9
+
+# Normal colors (0-7)
+regular0=3b4252  # black (nord1)
+regular1=bf616a  # red (nord11)
+regular2=87a66c  # green (slightly darkened nord14 for light-bg legibility)
+regular3=c5a565  # yellow (slightly darkened nord13 for light-bg legibility)
+regular4=5e81ac  # blue (nord10)
+regular5=b48ead  # magenta (nord15)
+regular6=6a9fb5  # cyan (slightly darkened nord8 for light-bg legibility)
+regular7=e5e9f0  # white (nord5)
+
+# Bright colors (8-15)
+bright0=4c566a   # bright black (nord3)
+bright1=bf616a   # bright red (nord11)
+bright2=a3be8c   # bright green (nord14)
+bright3=d08770   # bright yellow/orange (nord12)
+bright4=81a1c1   # bright blue (nord9)
+bright5=b48ead   # bright magenta (nord15)
+bright6=88c0d0   # bright cyan (nord8)
+bright7=d8dee9   # bright white (nord4)

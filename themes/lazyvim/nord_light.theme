@@ -1,0 +1,18 @@
+return {
+	{
+		"rmehri01/onenord.nvim",
+		lazy = false,
+		priority = 1000,
+		opts = {
+			theme = "light",
+		},
+	},
+	{
+		"LazyVim/LazyVim",
+		opts = {
+			colorscheme = "onenord-light",
+		},
+	},
+}
+
+-- vim: set filetype=lua :
