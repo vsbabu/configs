@@ -26,7 +26,6 @@
         "power-profiles-daemon",
         "battery",
         "clock",
-        "tray",
         "custom/power"
     ],
     // Modules configuration
@@ -103,14 +102,14 @@
             "deactivated": ""
         }
     },
-    "tray": {
-        // "icon-size": 21,
-        "spacing": 10,
-        // "icons": {
-        //   "blueman": "bluetooth",
+    //"tray": {
+     //   // "icon-size": 21,
+      //  "spacing": 10,
+       // "icons": {
+        //  "sway-things open bluetooth": "⚙"
         //   "TelegramDesktop": "$HOME/.local/share/icons/hicolor/16x16/apps/telegram.png"
-        // }
-    },
+       // }
+    //},
     "clock": {
         "format": "{:%a %d/%m %I:%M}",
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
@@ -171,7 +170,7 @@
         "format-linked": "{ifname} (No IP) ",
         "format-disconnected": "Disconnected ⚠",
         "format-alt": "{ifname}: {ipaddr}/{cidr}",
-        "on-click": "sway-wifi"
+        "on-click": "sway-things open network"
     },
     "pulseaudio": {
         // "scroll-step": 1, // %, can be a float
@@ -190,7 +189,7 @@
             "car": "",
             "default": ["", "", ""]
         },
-        "on-click": "pavucontrol"
+        "on-click": "sway-things open sound"
     },
     "custom/power": {
       "format" : "⏻ ",

@@ -54,7 +54,7 @@ bindsym XF86Sleep exec systemctl suspend
 # ╰───────────────────────────────────────────────────────────────────────╯
 # Border colors: black-metal theme
 client.focused #718096 #404552 #f7fafc #718096 #718096
-gaps inner 5
+gaps inner 6
 smart_gaps on
 default_border pixel 2
 default_floating_border pixel 2
@@ -90,12 +90,15 @@ for_window [app_id="zen"]     focus
 for_window [app_id="pwsafe"]  focus
 # ─── Floating Windows ───
 for_window [app_id="org.gnome.Nautilus"]    floating enable, resize set width 1000 height 600, move position center
+for_window [app_id="nemo"]    floating enable, resize set width 1000 height 600, move position center
 for_window [app_id="com.chmouel.raffi"]     floating enable, border none, resize set width 45 ppt height 78 ppt, move position center
+for_window [app_id="io.github.mowi12.SwayThings"]     floating enable, border none, resize set width 1000 height 800, move position center
 for_window [class="GitHub Desktop"]         floating enable, resize set width 1000 height 600, move position center
 for_window [app_id="pwsafe"]                floating enable, resize set width 600 height 800, move position right
 for_window [app_id="wdisplays"]                floating enable, resize set width 600 height 800, move position right
 for_window [app_id="org.pulseaudio.pavucontrol"]  floating enable, resize set width 1000 height 600, move position right
 for_window [app_id="org.gnome.Rhythmbox3"]  floating enable, resize set width 1000 height 600, move position right
+for_window [app_id="com.transmissionbt.transmission"]  floating enable, resize set width 1000 height 600, move position right
 # see ../scripts/sway-popup-tui
 for_window [app_id="floating_shell"] floating enable, border pixel 4, move position center
 
@@ -111,7 +114,7 @@ bindsym $mod+Return exec $term
 bindsym $mod+Shift+Return exec zen --new-tab about:newtab; exec swaymsg [app_id="zen"] focus, workspace 2
 bindsym $mod+Space exec $menu
 bindsym $mod+Shift+Space exec raffi
-bindsym $mod+e exec nautilus
+bindsym $mod+e exec nemo
 bindsym $mod+q kill
 bindsym --locked XF86PowerOff exec systemctl suspend | swaylock
 bindsym $mod+Shift+n exec swaync-client -t -sw
@@ -240,8 +243,12 @@ output HDMI-A-1 {
     position 0,0
     bg ~/.wallpaper.png tile
 }
+
+
 # ╭───────────────────────────────────────────────────────────────────────╮
 # │ STARTUP                                                               │
 # ╰───────────────────────────────────────────────────────────────────────╯
 workspace 1
 exec $term
+
+include ~/.config/sway/sway-things/*.conf

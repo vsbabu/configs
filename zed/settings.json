@@ -45,9 +45,9 @@
     "dark": "Catppuccin Mocha"
   },
   "theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "Catppuccin Latte (teal)",
-    "dark": "Catppuccin Frappé",
+    "dark": "Everforest Dark Medium (blur)",
   },
   "buffer_font_family": "JetBrainsMono Nerd Font",
   "ui_font_family": "Victor Mono",

@@ -1,4 +1,5 @@
 **/*.bak
+sway/sway-things/**
 personal.el
 theme.el
 current.theme
