@@ -6,7 +6,8 @@ vim.opt.expandtab = true
 vim.opt.shiftwidth = 2
 vim.opt.softtabstop = -1
 vim.opt.number = true
-vim.cmd("syntax on | colorscheme habamax | highlight Normal guifg=#d3c6aa guibg=#2f383e")
+-- vim.cmd("syntax on | colorscheme habamax | highlight Normal guifg=#d3c6aa guibg=#2f383e")
+vim.cmd("syntax on | colorscheme habamax | highlight Normal guifg=#000000 guibg=#efefef")
 vim.keymap.set("n", "<space>y", function()
   vim.fn.setreg("+", vim.fn.expand("%:p"))
 end)

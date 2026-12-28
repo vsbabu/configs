@@ -12,6 +12,8 @@
 (load! "personal")
 (load! "theme")
 
+(setq shell-file-name (executable-find "bash"))
+
 ; these themes have different font-sizes; make it all same and assign colors
 (custom-theme-set-faces! '(doom-everforest doom-everforest-light)
   `(org-level-1 :foreground ,(doom-color 'red) :weight bold )

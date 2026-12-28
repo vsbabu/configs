@@ -1,2 +1,2 @@
-(setq doom-theme 'ayu-light)
+(setq doom-theme 'doom-ayu-light)
 ; vim: set filetype=lisp :
